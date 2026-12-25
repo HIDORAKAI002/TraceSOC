@@ -1,0 +1,210 @@
+[
+  {
+    "datasetId": "training-hall",
+    "rows": [
+      {
+        "eventId": "q14",
+        "timestamp": "2025-01-08T09:03:00.000Z",
+        "source": "network",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-91",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q14",
+        "kind": "flow"
+      },
+      {
+        "eventId": "q13",
+        "timestamp": "2025-01-08T10:01:00.000Z",
+        "source": "auth",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q13",
+        "outcome": "success"
+      },
+      {
+        "eventId": "q12",
+        "timestamp": "2025-01-08T09:04:00.000Z",
+        "source": "firewall",
+        "tenant": "hall-a",
+        "host": "",
+        "user": "",
+        "session": "",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q12",
+        "decision": "allow"
+      },
+      {
+        "eventId": "q11",
+        "timestamp": "2025-01-08T09:03:00.000Z",
+        "source": "network",
+        "tenant": "hall-a",
+        "host": "",
+        "user": "",
+        "session": "",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q11",
+        "kind": "flow"
+      },
+      {
+        "eventId": "q09",
+        "timestamp": "2025-01-08T09:08:00.000Z",
+        "source": "firewall",
+        "tenant": "hall-b",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q09",
+        "decision": "deny"
+      },
+      {
+        "eventId": "q08",
+        "timestamp": "2025-01-08T09:02:00.000Z",
+        "source": "endpoint",
+        "tenant": "hall-b",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q08",
+        "event_code": "4688",
+        "processName": "calc.exe"
+      },
+      {
+        "eventId": "q07",
+        "timestamp": "2025-01-08T09:06:00.000Z",
+        "source": "network",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "ravi",
+        "session": "case-14",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q07",
+        "kind": "flow"
+      },
+      {
+        "eventId": "q06",
+        "timestamp": "2025-01-08T09:04:00.000Z",
+        "source": "endpoint",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "ravi",
+        "session": "case-14",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q06",
+        "event_code": "4688",
+        "processName": "notepad.exe"
+      },
+      {
+        "eventId": "q05",
+        "timestamp": "2025-01-08T09:02:00.000Z",
+        "source": "auth",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "ravi",
+        "session": "case-14",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q05",
+        "outcome": "success"
+      },
+      {
+        "eventId": "q04",
+        "timestamp": "2025-01-08T09:07:00.000Z",
+        "source": "network",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q04",
+        "kind": "dns",
+        "query": "printer.example"
+      },
+      {
+        "eventId": "q02",
+        "timestamp": "2025-01-08T09:03:00.000Z",
+        "source": "endpoint",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q02",
+        "event_code": "4688",
+        "processName": "calc.exe"
+      },
+      {
+        "eventId": "q01",
+        "timestamp": "2025-01-08T09:01:00.000Z",
+        "source": "auth",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q01",
+        "outcome": "success"
+      },
+      {
+        "eventId": "q03",
+        "timestamp": "2025-01-08T09:05:00.000Z",
+        "source": "firewall",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q03",
+        "decision": "allow",
+        "destinationIp": "198.51.100.10"
+      },
+      {
+        "eventId": "q02",
+        "timestamp": "2025-01-08T09:03:00.000Z",
+        "source": "endpoint",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q02",
+        "event_code": "4688",
+        "processName": "calc.exe"
+      },
+      {
+        "eventId": "q01",
+        "timestamp": "2025-01-08T09:01:00.000Z",
+        "source": "auth",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q01",
+        "outcome": "success"
+      }
+    ]
+  },
+  {
+    "datasetId": "isolated-room",
+    "rows": [
+      {
+        "eventId": "q10",
+        "timestamp": "2025-01-08T09:02:00.000Z",
+        "source": "auth",
+        "tenant": "hall-a",
+        "host": "device-7",
+        "user": "sam",
+        "session": "case-12",
+        "sourceIp": "192.0.2.10",
+        "message": "observation q10",
+        "outcome": "failure"
+      }
+    ]
+  }
+]

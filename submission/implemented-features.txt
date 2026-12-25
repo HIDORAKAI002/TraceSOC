@@ -1,0 +1,5 @@
+Local import of JSON, NDJSON and CSV with file/row limits and rejected-record reasons. Source adapters cover authentication, endpoint, firewall and network records. Events retain time, source, scope and available identity.
+
+The engine preserves duplicate evidence, orders events by UTC, and uses a bounded time window plus scoped identity. Every inferred edge cites both events, elapsed time, matching fields and heuristic link strength. It will not group activity on shared IP alone. A small versioned set of evidence-based ATT&CK candidates distinguishes recorded activity from interpretation.
+
+The workbench provides an incident queue, evidence chain, timeline and replay, missing-source comparison, local analyst review of recommendations and report export. Approval is a simulation only. The repository includes a four-source synthetic story, an independent synthetic acceptance corpus and a separately attributed public LANL metadata sample.

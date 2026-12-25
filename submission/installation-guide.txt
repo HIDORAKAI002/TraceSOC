@@ -1,0 +1,9 @@
+Requirements: Node.js 20 or newer with npm and a modern browser. No npm install, API key, paid service, external database, GPU or sensor is needed.
+
+1. Download or clone the project and open a terminal in the directory containing package.json.
+2. Run npm start. Open http://127.0.0.1:4173 in your browser. Use the local server rather than opening index.html as a file.
+3. The bundled synthetic replay is available in the dashboard. Inspect the work-17 case, select an event or link, and review its evidence. To try the separate public metadata replay, import data/recorded-lanl.json.
+4. Run npm test for regression checks and npm run benchmark to reproduce the local benchmark. Runtime depends on your machine.
+5. Press Ctrl+C in the server terminal to stop. If port 4173 is occupied, close the other instance or set PORT to an unused local port before starting.
+
+Use synthetic or authorized, de-identified records. Keep a copy of exports you need before reloading. Nothing executes on an endpoint.

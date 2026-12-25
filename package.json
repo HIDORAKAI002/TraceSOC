@@ -1,0 +1,15 @@
+{
+  "name": "tracesoc-aicuxora",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Local-first defensive log reconstruction with human review.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node scripts/start.mjs",
+    "test": "node --test",
+    "benchmark": "node scripts/benchmark.mjs"
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "measuredAtUtc": "2026-12-25T22:27:56.131Z",
+  "rules": "TraceSOC capability annotations 1.0.0",
+  "synthetic": {
+    "grouping": {
+      "raw": 16,
+      "unique": 14,
+      "duplicates": 2,
+      "expectedWorkItems": 8,
+      "engine": {
+        "tp": 10,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "mixedGroups": 0,
+        "splitTrueGroups": 0,
+        "workItems": 8,
+        "compression": 0.5
+      },
+      "baseline": {
+        "tp": 10,
+        "fp": 36,
+        "fn": 0,
+        "precision": 0.21739130434782608,
+        "recall": 1,
+        "mixedGroups": 1,
+        "splitTrueGroups": 0,
+        "workItems": 4,
+        "compression": 0.75
+      },
+      "note": "Pairwise metrics over a constructed partition; work-item reduction not measured analyst time saved."
+    },
+    "mapping": {
+      "rows": 18,
+      "observableStages": {
+        "tp": 18,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1
+      },
+      "techniques": {
+        "tp": 7,
+        "fp": 0,
+        "fn": 0,
+        "precision": 1,
+        "recall": 1,
+        "exactSetMatch": 1,
+        "mappedRows": 7,
+        "coverage": 0.3888888888888889,
+        "expectedAbstentions": 11,
+        "correctAbstentions": 11
+      }
+    },
+    "boundary": {
+      "about": "Four oracle-known 2-record groups. Two retain joint identity, one crosses machines and one loses identifiers. This deliberately tests an unsupported boundary.",
+      "engine": {
+        "tp": 2,
+        "fp": 0,
+        "fn": 2,
+        "precision": 1,
+        "recall": 0.5,
+        "mixedGroups": 0,
+        "splitTrueGroups": 2,
+        "workItems": 6
+      },
+      "timeBuckets": {
+        "tp": 4,
+        "fp": 24,
+        "fn": 0,
+        "precision": 0.14285714285714285,
+        "recall": 1,
+        "mixedGroups": 1,
+        "splitTrueGroups": 0,
+        "workItems": 1
+      }
+    }
+  },
+  "publicReplay": {
+    "actualRows": 12,
+    "accepted": 12,
+    "rejected": 0,
+    "sourceFamilies": [
+      "auth",
+      "endpoint",
+      "network"
+    ],
+    "projectedSchemaFamilies": [
+      "Windows authentication",
+      "process start/end",
+      "router flow",
+      "DNS"
+    ],
+    "inferredWorkItems": 12,
+    "inferredEdges": 0,
+    "fieldAccuracy": null,
+    "note": "12 published, de-identified examples; no field incident labels or cross-dataset alignment. A synthetic epoch renders relative seconds only."
+  },
+  "timing": {
+    "environment": {
+      "cpu": "13th Gen Intel(R) Core(TM) i7-13650HX",
+      "logicalCPUs": 20,
+      "ramGiB": 15.71,
+      "os": "Windows_NT 10.0.26200",
+      "arch": "x64",
+      "node": "v26.13.0"
+    },
+    "methodology": "Wall-clock execution using Node performance.now(); single process, same JSON string, fixed mixed-source workload, 10% exact duplicates. One first size-specific call, three warmups, then 21 measured repeats. Nearest-rank percentiles. Excludes generation, disk I/O, network, browser graph rendering and analyst latency. Other processes/GC can affect results.",
+    "samples": [
+      {
+        "rows": 1000,
+        "bytes": 222491,
+        "unique": 900,
+        "workItems": 100,
+        "warmups": 3,
+        "repeats": 21,
+        "firstCallMs": {
+          "jsonParseAndNormalize": 52.59,
+          "correlation": 30.67,
+          "combined": 83.26
+        },
+        "warmMs": {
+          "jsonParseAndNormalize": {
+            "p50": 27.2,
+            "p95": 38.56
+          },
+          "correlation": {
+            "p50": 28.9,
+            "p95": 35.87
+          },
+          "combined": {
+            "p50": 57.6,
+            "p95": 70.23
+          }
+        }
+      },
+      {
+        "rows": 5000,
+        "bytes": 1121391,
+        "unique": 4500,
+        "workItems": 500,
+        "warmups": 3,
+        "repeats": 21,
+        "firstCallMs": {
+          "jsonParseAndNormalize": 138.99,
+          "correlation": 123.68,
+          "combined": 262.67
+        },
+        "warmMs": {
+          "jsonParseAndNormalize": {
+            "p50": 115.12,
+            "p95": 142.18
+          },
+          "correlation": {
+            "p50": 117.48,
+            "p95": 137
+          },
+          "combined": {
+            "p50": 239.88,
+            "p95": 262.28
+          }
+        }
+      }
+    ]
+  }
+}

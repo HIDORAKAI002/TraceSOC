@@ -1,0 +1,90 @@
+[
+  {
+    "tenant": "sandbox",
+    "user": "worker1",
+    "host": "dev1",
+    "session": "seq1",
+    "eventId": "b11",
+    "timestamp": "2025-01-08T10:02:00Z",
+    "source": "auth",
+    "outcome": "success",
+    "message": "Boundary record b11"
+  },
+  {
+    "tenant": "sandbox",
+    "user": "worker1",
+    "host": "dev1",
+    "session": "seq1",
+    "eventId": "b12",
+    "timestamp": "2025-01-08T10:03:00Z",
+    "source": "network",
+    "kind": "flow",
+    "message": "Boundary record b12"
+  },
+  {
+    "tenant": "sandbox",
+    "user": "worker2",
+    "host": "dev2",
+    "session": "seq2",
+    "eventId": "b21",
+    "timestamp": "2025-01-08T10:02:00Z",
+    "source": "auth",
+    "outcome": "success",
+    "message": "Boundary record b21"
+  },
+  {
+    "tenant": "sandbox",
+    "user": "worker2",
+    "host": "dev2",
+    "session": "seq2",
+    "eventId": "b22",
+    "timestamp": "2025-01-08T10:03:00Z",
+    "source": "network",
+    "kind": "flow",
+    "message": "Boundary record b22"
+  },
+  {
+    "tenant": "sandbox",
+    "user": "worker3",
+    "host": "dev3",
+    "session": "seq3",
+    "eventId": "b31",
+    "timestamp": "2025-01-08T10:02:00Z",
+    "source": "auth",
+    "outcome": "success",
+    "message": "Boundary record b31"
+  },
+  {
+    "tenant": "sandbox",
+    "user": "worker3",
+    "host": "another-device",
+    "session": "seq3",
+    "eventId": "b32",
+    "timestamp": "2025-01-08T10:03:00Z",
+    "source": "network",
+    "kind": "flow",
+    "message": "Boundary record b32"
+  },
+  {
+    "tenant": "sandbox",
+    "user": "worker4",
+    "host": "dev4",
+    "session": "seq4",
+    "eventId": "b41",
+    "timestamp": "2025-01-08T10:02:00Z",
+    "source": "auth",
+    "outcome": "success",
+    "message": "Boundary record b41"
+  },
+  {
+    "tenant": "sandbox",
+    "user": "",
+    "host": "",
+    "session": "",
+    "eventId": "b42",
+    "timestamp": "2025-01-08T10:03:00Z",
+    "source": "network",
+    "kind": "flow",
+    "message": "Boundary record b42"
+  }
+]

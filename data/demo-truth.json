@@ -1,0 +1,64 @@
+{
+  "notice": "Synthetic QA hypotheses only; do not supply to normalizer, correlation, or UI. Group membership is fixture designer intent, not an attack ground-truth claim.",
+  "datasetId": "demo",
+  "investigationGroup": [
+    "A1",
+    "A2",
+    "A3",
+    "A4",
+    "E1",
+    "E2",
+    "N1",
+    "F1",
+    "N2"
+  ],
+  "decoyGroups": [
+    [
+      "B1",
+      "B2"
+    ],
+    [
+      "B3"
+    ],
+    [
+      "O1"
+    ],
+    [
+      "U1"
+    ],
+    [
+      "T1",
+      "T2"
+    ]
+  ],
+  "duplicateRecordId": "N1",
+  "facts": [
+    {
+      "stage": "Access-related observations",
+      "evidence": [
+        "A1",
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "limits": "Three failures and a subsequent RDP sign-in are not proof of password theft."
+    },
+    {
+      "stage": "Endpoint activity",
+      "evidence": [
+        "E1",
+        "E2"
+      ],
+      "limits": "Use of PowerShell and a service registration can be legitimate."
+    },
+    {
+      "stage": "Network activity",
+      "evidence": [
+        "N1",
+        "F1",
+        "N2"
+      ],
+      "limits": "DNS, firewall allow and outbound bytes do not establish malicious egress or file transfer purpose."
+    }
+  ]
+}

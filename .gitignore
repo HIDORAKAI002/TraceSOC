@@ -1,0 +1,11 @@
+node_modules/
+.env
+.env.*
+*.pem
+*.key
+*.log
+__pycache__/
+*.pyc
+submission/*.mp4
+submission/*.wav
+submission/*.webm

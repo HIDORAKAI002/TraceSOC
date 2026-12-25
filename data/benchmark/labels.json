@@ -1,0 +1,20 @@
+{
+  "groups": {
+    "q01": "A",
+    "q02": "A",
+    "q03": "A",
+    "q04": "A",
+    "q05": "B",
+    "q06": "B",
+    "q07": "B",
+    "q08": "C",
+    "q09": "C",
+    "q10": "D",
+    "q11": "E",
+    "q12": "F",
+    "q13": "G",
+    "q14": "H"
+  },
+  "meaning": "Group IDs denote simulated analyst work items, not real attacks or known adversary causation. Same-name entities in a different dataset or tenant are different. Missing identifiers do not establish a link.",
+  "mapping": "These scenario rows contain ordinary observations without an explicit adversary signal; imported or unsupported labels must not count as verified findings."
+}

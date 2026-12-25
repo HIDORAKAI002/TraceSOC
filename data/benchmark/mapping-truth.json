@@ -1,0 +1,90 @@
+{
+  "m01": {
+    "stage": "process_start",
+    "techniques": [
+      "T1059.001"
+    ]
+  },
+  "m02": {
+    "stage": "login_success",
+    "techniques": [
+      "T1021.001"
+    ]
+  },
+  "m03": {
+    "stage": "service_change",
+    "techniques": [
+      "T1543.003"
+    ]
+  },
+  "m04": {
+    "stage": "service_change",
+    "techniques": [
+      "T1543.003"
+    ]
+  },
+  "m05": {
+    "stage": "connection_allowed",
+    "techniques": []
+  },
+  "m06": {
+    "stage": "connection_blocked",
+    "techniques": []
+  },
+  "m07": {
+    "stage": "data_transfer",
+    "techniques": []
+  },
+  "m08": {
+    "stage": "login_success",
+    "techniques": []
+  },
+  "m09": {
+    "stage": "process_start",
+    "techniques": []
+  },
+  "m10": {
+    "stage": "dns_query",
+    "techniques": []
+  },
+  "m11": {
+    "stage": "login_failure",
+    "techniques": []
+  },
+  "m12": {
+    "stage": "login_failure",
+    "techniques": []
+  },
+  "m13": {
+    "stage": "login_failure",
+    "techniques": [
+      "T1110"
+    ]
+  },
+  "m14": {
+    "stage": "process_start",
+    "techniques": []
+  },
+  "m15": {
+    "stage": "login_success",
+    "techniques": []
+  },
+  "m16": {
+    "stage": "process_start",
+    "techniques": [
+      "T1059.001"
+    ],
+    "nonMaliciousCounterexample": true
+  },
+  "m17": {
+    "stage": "login_success",
+    "techniques": [
+      "T1021.001"
+    ],
+    "nonMaliciousCounterexample": true
+  },
+  "m18": {
+    "stage": "device_note",
+    "techniques": []
+  }
+}

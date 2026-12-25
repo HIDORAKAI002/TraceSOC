@@ -1,0 +1,3 @@
+Next: have two analysts independently label a larger, permissioned replay. Freeze the scenarios before changing the rules and report disagreements. Compare pairwise recall and false merges with time-only and dedup-only baselines, broken down by source and by missing identity.
+
+Then: add read-only schema adapters for more log exporters, test clock drift without silently rewriting evidence, and version rule changes. Measure responsiveness on older laptops with larger bounded inputs. Add an accessible way for reviewers to flag disputed links and retain that feedback separately from the original evidence. These are proposals, not shipped features. Any operational use would also need access controls, retention decisions and independent privacy and security review.
