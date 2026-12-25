@@ -1,230 +1,230 @@
 1
-00:00:00,116 --> 00:00:02,872
+00:00:00,084 --> 00:00:02,084
 An analyst sees failed sign-ins,
 
 2
-00:00:02,872 --> 00:00:06,634
+00:00:02,084 --> 00:00:04,814
 a new service, and a network alert.
 
 3
-00:00:06,634 --> 00:00:10,444
+00:00:04,814 --> 00:00:07,578
 Three tools, three timelines.
 
 4
-00:00:10,444 --> 00:00:14,908
+00:00:07,578 --> 00:00:10,818
 Are these one investigation or three
 coincidences?
 
 5
-00:00:14,908 --> 00:00:14,397
+00:00:10,818 --> 00:00:14,397
 TraceSOC puts the explanation right next
 to the evidence.
 
 6
-00:00:16,116 --> 00:00:21,917
+00:00:16,084 --> 00:00:20,294
 First, a reality check. These twelve
 records come from the public
 
 7
-00:00:21,917 --> 00:00:25,300
+00:00:20,294 --> 00:00:22,748
 Los Alamos security data set.
 
 8
-00:00:25,300 --> 00:00:28,086
+00:00:22,748 --> 00:00:24,770
 We import the file locally.
 
 9
-00:00:28,086 --> 00:00:31,000
+00:00:24,770 --> 00:00:26,884
 Without strong shared identifiers,
 
 10
-00:00:31,000 --> 00:00:35,299
+00:00:26,884 --> 00:00:30,004
 the workbench leaves twelve separate
 observations.
 
 11
-00:00:35,299 --> 00:00:33,048
+00:00:30,004 --> 00:00:33,048
 It does not invent an attack to make a
 better-looking graph.
 
 12
-00:00:36,116 --> 00:00:39,616
+00:00:36,084 --> 00:00:38,624
 Now load the labeled training scenario.
 
 13
-00:00:39,616 --> 00:00:44,163
+00:00:38,624 --> 00:00:41,923
 This one is synthetic, so we can
 deliberately test duplicates and
 
 14
-00:00:44,163 --> 00:00:50,108
+00:00:41,923 --> 00:00:46,237
 misleading coincidences. Seventeen input
 rows become sixteen distinct
 
 15
-00:00:50,108 --> 00:00:54,084
+00:00:46,237 --> 00:00:49,122
 observations and six reviewable cases.
 
 16
-00:00:54,084 --> 00:00:51,861
+00:00:49,122 --> 00:00:51,861
 Let's follow the workstation seventeen
 case.
 
 17
-00:00:55,116 --> 00:00:59,147
+00:00:55,084 --> 00:00:58,009
 Here, nine observations are connected.
 
 18
-00:00:59,147 --> 00:01:04,148
+00:00:58,009 --> 00:01:01,638
 Select an event and you can see what the
 source actually recorded.
 
 19
-00:01:04,148 --> 00:01:07,772
+00:01:01,638 --> 00:01:04,268
 Select a connecting line instead and you
 see a different kind of
 
 20
-00:01:07,772 --> 00:01:12,657
+00:01:04,268 --> 00:01:07,812
 claim: two observations probably belong
 together.
 
 21
-00:01:12,657 --> 00:01:10,887
+00:01:07,812 --> 00:01:10,887
 The reason and both evidence references
 are inspectable.
 
 22
-00:01:17,116 --> 00:01:20,219
+00:01:17,084 --> 00:01:19,336
 Read the timeline from the beginning.
 
 23
-00:01:20,219 --> 00:01:24,987
+00:01:19,336 --> 00:01:22,796
 There are failed sign-ins before a
 successful remote login.
 
 24
-00:01:24,987 --> 00:01:29,947
+00:01:22,796 --> 00:01:26,395
 Later, the endpoint records a service
 registration.
 
 25
-00:01:29,947 --> 00:01:33,729
+00:01:26,395 --> 00:01:29,139
 Network records show activity afterward.
 
 26
-00:01:33,729 --> 00:01:37,836
+00:01:29,139 --> 00:01:32,119
 Timing gives us an order, not a verdict.
 
 27
-00:01:37,836 --> 00:01:41,351
+00:01:32,119 --> 00:01:34,670
 An administrator doing legitimate
 maintenance could produce some
 
 28
-00:01:41,351 --> 00:01:36,154
+00:01:34,670 --> 00:01:36,154
 of the same evidence.
 
 29
-00:01:40,116 --> 00:01:43,575
+00:01:40,084 --> 00:01:42,594
 What if the endpoint feed goes missing?
 
 30
-00:01:43,575 --> 00:01:47,591
+00:01:42,594 --> 00:01:45,508
 Watch the input and case counts as we omit
 it and replay the same
 
 31
-00:01:47,591 --> 00:01:52,731
+00:01:45,508 --> 00:01:49,238
 scenario. The main case now has seven
 observations,
 
 32
-00:01:52,731 --> 00:01:58,052
+00:01:49,238 --> 00:01:53,099
 not nine. The remaining links can still be
 strong.
 
 33
-00:01:58,052 --> 00:01:55,653
+00:01:53,099 --> 00:01:55,653
 The missing service evidence cannot be
 claimed.
 
 34
-00:02:02,116 --> 00:02:06,643
+00:02:02,084 --> 00:02:05,369
 Restore the feed, then open the response
 review.
 
 35
-00:02:06,643 --> 00:02:10,439
+00:02:05,369 --> 00:02:08,124
 The analyst can ask for an approved change
 ticket and compare the
 
 36
-00:02:10,439 --> 00:02:13,858
+00:02:08,124 --> 00:02:10,604
 sign-in with the identity provider.
 
 37
-00:02:13,858 --> 00:02:16,841
+00:02:10,604 --> 00:02:12,769
 I'll approve the proposed review.
 
 38
-00:02:16,841 --> 00:02:21,712
+00:02:12,769 --> 00:02:16,303
 That's a local annotation. No host was
 isolated,
 
 39
-00:02:21,712 --> 00:02:19,783
+00:02:16,303 --> 00:02:19,783
 no account was disabled, and nobody was
 contacted.
 
 40
-00:02:25,116 --> 00:02:27,755
+00:02:25,084 --> 00:02:26,999
 On a separate synthetic benchmark,
 
 41
-00:02:27,755 --> 00:02:33,253
+00:02:26,999 --> 00:02:30,989
 the engine found all ten labeled event
 pairs with no extra pairings.
 
 42
-00:02:33,253 --> 00:02:37,531
+00:02:30,989 --> 00:02:34,093
 On a harder set with incomplete or cross-
 host identities,
 
 43
-00:02:37,531 --> 00:02:43,139
+00:02:34,093 --> 00:02:38,162
 it found only two of four. Good precision
 does not make missing evidence
 
 44
-00:02:43,139 --> 00:02:39,127
+00:02:38,162 --> 00:02:39,127
 appear.
 
 45
-00:02:43,116 --> 00:02:46,988
+00:02:43,084 --> 00:02:45,894
 The redacted export lets a reviewer share
 a case summary without
 
 46
-00:02:46,988 --> 00:02:50,667
+00:02:45,894 --> 00:02:48,563
 exporting the underlying event details.
 
 47
-00:02:50,667 --> 00:02:53,898
+00:02:48,563 --> 00:02:50,908
 TraceSOC is a local prototype,
 
 48
-00:02:53,898 --> 00:02:56,923
+00:02:50,908 --> 00:02:53,103
 not a live monitoring service.
 
 49
-00:02:56,923 --> 00:03:00,484
+00:02:53,103 --> 00:02:55,687
 Its value is simple: show what happened,
 
 50
-00:03:00,484 --> 00:03:02,730
+00:02:55,687 --> 00:02:57,317
 show why the events were linked,
 
 51
-00:03:02,730 --> 00:02:59,551
+00:02:57,317 --> 00:02:59,551
 and leave the decision with the analyst.
